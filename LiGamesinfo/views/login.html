@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход — LiGames.info</title>
+    <link rel="stylesheet" href="../web/css/site.css">
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="../index.html" class="logo-link">
+                <img src="../logo.png" alt="LiGames.info" class="logo-img">
+            </a>
+            <div class="search-box">
+                <input type="text" placeholder="Поиск персонажа..." class="search-input">
+                <button class="search-btn">Найти</button>
+            </div>
+            <a href="login.html" class="btn-login">Войти</a>
+        </div>
+    </header>
+
+    <!-- МЕНЮ -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="../index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="universes.html">Вселенные</a></li>
+                <li><a href="about.html">О проекте</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ (ФОРМА ВХОДА) -->
+    <main class="container main-content">
+        <div class="auth-container">
+            <h2 class="page-title" style="text-align: center;">Вход в аккаунт</h2>
+            
+            <form class="auth-form" id="loginForm" action="#" method="POST">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" class="form-control" placeholder="Введите ваш email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" class="form-control" placeholder="Введите пароль" required>
+                </div>
+
+                <button type="submit" class="btn-submit">Войти</button>
+                
+                <p class="auth-link-text">
+                    Нет аккаунта? <a href="register.html">Зарегистрироваться</a>
+                </p>
+            </form>
+        </div>
+    </main>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <h4 class="footer-logo">LiGames.info</h4>
+                <p class="footer-desc">Портфолио игровых персонажей. Исследуй героев из твоих любимых игр.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <ul class="footer-list">
+                    <li><span class="accent">Email:</span> Bershadsk.nd@yandex.ru</li>
+                    <li><span class="accent">Телефон:</span> +7 990 058 2276</li>
+                    <li><span class="accent">Телеграм:</span> @saswqio</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Правовая информация</h4>
+                <ul class="footer-list">
+                    <li><a href="../docs/privacy.pdf">Политика конфиденциальности</a></li>
+                    <li><a href="../docs/offer.pdf">Публичная оферта</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 LiGames.info. Все права защищены.</p>
+        </div>
+    </footer>
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // Останавливаем перезагрузку страницы
+            alert('Успешный вход! Добро пожаловать в LiGames.info.');
+            window.location.href = '../index.html'; // Возвращаем на главную
+        });
+    </script>
+</body>
+</html>

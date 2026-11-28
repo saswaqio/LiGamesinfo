@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LiGames.info — Каталог игровых персонажей</title>
+    <link rel="stylesheet" href="web/css/site.css">
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <header class="header">
+        <div class="container header-inner">
+            <!-- Логотип-щит -->
+            <a href="index.html" class="logo-link">
+                <img src="logo.png" alt="LiGames.info" class="logo-img">
+            </a>
+            
+                     <!-- Поиск -->
+            <div class="search-box">
+                <input type="text" placeholder="Поиск персонажа..." class="search-input" id="searchInput">
+                <button class="search-btn" id="searchBtn">Найти</button>
+            </div>
+
+            <!-- Кнопка Войти -->
+            <a href="views/login.html" class="btn-login">Войти</a>
+        </div>
+    </header>
+
+    <!-- МЕНЮ НАВИГАЦИИ -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="index.html" class="active">Главная</a></li>
+                <li><a href="views/catalog.html">Каталог</a></li>
+                <li><a href="views/universes.html">Вселенные</a></li>
+                <li><a href="views/about.html">О проекте</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ОСНОВНОЕ СОДЕРЖИМОЕ -->
+    <main class="container main-content">
+        <h2 class="page-title">Каталог персонажей</h2>
+        <!-- Панель фильтров -->
+        <div class="filter-panel">
+            <button class="filter-btn active" data-filter="all">Все</button>
+            <button class="filter-btn" data-filter="rpg">RPG</button>
+            <button class="filter-btn" data-filter="action">Экшен</button>
+            <button class="filter-btn" data-filter="horror">Хоррор</button>
+        </div>
+
+        <div class="character-grid">
+                               <!-- Карточка 1 -->
+            <div class="card" data-category="rpg" data-name="Геральт из Ривии" data-game="Ведьмак 3: Дикая Охота" data-desc="Ведьмак школы Волка. Опытный охотник на чудовищ, обладающий сверхчеловеческими рефлексами и магическими знаками. Его главная цель — защитить Цири и найти свое место в мире.">
+                <div class="card-img-wrap">
+                    <img src="geralt.jpg" alt="Геральт из Ривии" class="card-img">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-name">Геральт из Ривии</h3>
+                    <p class="card-game">Ведьмак 3: Дикая Охота</p>
+                </div>
+            </div>
+            <!-- Карточка 2 -->
+                        <div class="card" data-category="action" data-name="2B" data-game="NieR: Automata" data-desc="Боевой андроид из отряда Йорха. Обладает смертоносными навыками ближнего боя и может взламывать врагов. Внешне холодна и сдержана, но внутри нее скрывается глубокая история.">
+                <div class="card-img-wrap">
+                    <img src="2b.jpg" alt="2B" class="card-img">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-name">2B</h3>
+                    <p class="card-game">NieR: Automata</p>
+                </div>
+            </div>
+
+            <!-- Карточка 3 -->
+            <div class="card" data-category="action" data-name="Кратос" data-game="God of War" data-desc="Спартанский воин, ставший богом войны, а затем отцом. Обладает невероятной физической силой. В скандинавских землях он пытается воспитать сына Атрея и скрыть от него свое темное прошлое.">
+                <div class="card-img-wrap">
+                    <img src="kratos.jpg" alt="Кратос" class="card-img">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-name">Кратос</h3>
+                    <p class="card-game">God of War</p>
+                </div>
+            </div>
+            
+            <!-- Карточка 4 -->
+                        <div class="card" data-category="horror" data-name="Элли" data-game="The Last of Us" data-desc="Девушка, родившаяся в мире после апокалипсиса. Укус зомби не заразил её, что делает её ключом к спасению человечества. Смелая и жестокая в выживании, но сохранившая человечность.">
+                <div class="card-img-wrap">
+                    <img src="ellie.jpg" alt="Элли" class="card-img">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-name">Элли</h3>
+                    <p class="card-game">The Last of Us</p>
+                </div>
+            </div>
+
+            <!-- Карточка 5 -->
+                       <div class="card" data-category="action" data-name="Мастер Чиф" data-game="Halo" data-desc="Суперсолдат СПАРТАНЕЦ-II по прозвищу Джон-117. Мастер Чиф — легендарный защитник человечества, сражающийся с инопланетными силами Ковенанта и Потопом.">
+     <div class="card-img-wrap">
+                    <img src="master-chief.png" alt="Мастер Чиф" class="card-img">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-name">Мастер Чиф</h3>
+                    <p class="card-game">Halo</p>
+                </div>
+            </div>
+
+            <!-- Карточка 6 -->
+                        <div class="card" data-category="action" data-name="Лара Крофт" data-game="Tomb Raider" data-desc="Знаменитая британская расхитительница гробниц и археолог. Ловкая, умная и невероятно выносливая. Исследует древние руины по всему миру в поисках артефактов и приключений.">
+                <div class="card-img-wrap">
+                    <img src="lara.png" alt="Лара Крофт" class="card-img">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-name">Лара Крофт</h3>
+                    <p class="card-game">Tomb Raider</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- МОДАЛЬНОЕ ОКНО ПЕРСОНАЖА -->
+    <div id="characterModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <img id="modalImg" src="" alt="Персонаж" class="modal-img">
+                <div class="modal-info">
+                    <h2 id="modalName" class="modal-name"></h2>
+                    <p id="modalGame" class="modal-game"></p>
+                    <p id="modalDesc" class="modal-desc"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <!-- Левая часть -->
+            <div class="footer-col">
+                <h4 class="footer-logo">LiGames.info</h4>
+                <p class="footer-desc">Портфолио игровых персонажей. Исследуй героев из твоих любимых игр.</p>
+            </div>
+            
+            <!-- Центр -->
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <ul class="footer-list">
+                    <li><span class="accent">Email:</span> Bershadsk.nd@yandex.ru</li>
+                    <li><span class="accent">Телефон:</span> +7 990 058 2276</li>
+                    <li><span class="accent">Телеграм:</span> @saswqio</li>
+                </ul>
+            </div>
+
+            <!-- Правая часть -->
+            <div class="footer-col">
+                <h4>Правовая информация</h4>
+                <ul class="footer-list">
+                    <li><a href="docs/privacy.pdf">Политика конфиденциальности</a></li>
+                    <li><a href="docs/offer.pdf">Публичная оферта</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 LiGames.info. Все права защищены.</p>
+        </div>
+    </footer>
+<script src="web/js/site.js"></script>
+    <!-- Скрипт для модального окна -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const modal = document.getElementById('characterModal');
+            const modalImg = document.getElementById('modalImg');
+            const modalName = document.getElementById('modalName');
+            const modalGame = document.getElementById('modalGame');
+            const modalDesc = document.getElementById('modalDesc');
+            const closeBtn = document.querySelector('.close-modal');
+            
+            // Находим все карточки заново
+            const allCards = document.querySelectorAll('.card');
+
+            allCards.forEach(card => {
+                card.addEventListener('click', () => {
+                    const imgSrc = card.querySelector('.card-img').src;
+                    // Берем данные из атрибутов, которые ты вписала для Геральта
+                    const name = card.getAttribute('data-name') || card.querySelector('.card-name').innerText;
+                    const game = card.getAttribute('data-game') || card.querySelector('.card-game').innerText;
+                    const desc = card.getAttribute('data-desc') || 'Описание пока отсутствует.';
+
+                    modalImg.src = imgSrc;
+                    modalName.innerText = name;
+                    modalGame.innerText = game;
+                    modalDesc.innerText = desc;
+
+                    modal.style.display = 'flex';
+                });
+            });
+
+            closeBtn.addEventListener('click', () => {
+                modal.style.display = 'none';
+            });
+
+            window.addEventListener('click', (event) => {
+                if (event.target === modal) {
+                    modal.style.display = 'none';
+                }
+            });
+        });
+    </script>
+   </body>
+</html>

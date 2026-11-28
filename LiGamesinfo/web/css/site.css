@@ -1,0 +1,629 @@
+/* --- СБРОС СТИЛЕЙ И БАЗА --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1a1a2e; /* Основной фон */
+    color: #eaeaea;            /* Основной текст */
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- ШАПКА (HEADER) --- */
+.header {
+    background-color: #16213e; /* Фон шапки */
+    border-bottom: 2px solid #0f3460; /* Нижняя граница */
+    padding: 15px 0;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Логотип */
+.logo-img {
+    height: 50px; 
+    width: auto;
+    filter: drop-shadow(0 0 5px rgba(233, 69, 96, 0.4)); /* Легкое свечение */
+}
+
+/* Поиск */
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: #0f3460;
+    border-radius: 20px;
+    padding: 5px 15px;
+    width: 300px;
+}
+
+.search-input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #eaeaea;
+    font-size: 14px;
+    width: 100%;
+}
+
+.search-input::placeholder {
+    color: #aaa;
+}
+
+.search-btn {
+    background: none;
+    border: none;
+    color: #e94560;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Кнопка Войти */
+.btn-login {
+    border: 1px solid #eaeaea;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.btn-login:hover {
+    color: #e94560;
+    background-color: #0f3460;
+}
+
+/* --- МЕНЮ (NAV) --- */
+.navbar {
+    background-color: #0f3460;
+    height: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 30px; /* Отступ между ссылками */
+}
+
+.nav-list a {
+    font-size: 16px;
+    color: #eaeaea;
+    transition: color 0.3s ease;
+}
+
+.nav-list a:hover, 
+.nav-list a.active {
+    color: #e94560; /* Подсветка при наведении */
+}
+
+/* --- ОСНОВНОЙ КОНТЕНТ (MAIN) --- */
+.main-content {
+    flex: 1;
+    padding: 40px 20px;
+}
+
+.page-title {
+    color: #e94560;
+    font-size: 24px;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+/* Сетка карточек */
+.character-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px; /* Отступ между карточками */
+}
+
+/* Карточка персонажа */
+.card {
+    background-color: #16213e;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(233, 69, 96, 0.3); /* Свечение при наведении */
+}
+
+.card-img-wrap {
+    width: 100%;
+    height: 220px; /* Квадратные картинки */
+    background-color: #0f3460; /* Заглушка, если нет фото */
+}
+
+.card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card-info {
+    padding: 15px;
+}
+
+.card-name {
+    color: #e94560;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.card-game {
+    color: #aaa;
+    font-size: 14px;
+}
+
+/* --- ПОДВАЛ (FOOTER) --- */
+.footer {
+    background-color: #16213e;
+    margin-top: auto;
+}
+
+.footer-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+    padding: 40px 20px;
+}
+
+.footer-col h4 {
+    color: #e94560;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.footer-logo {
+    font-size: 20px !important;
+}
+
+.footer-desc {
+    font-size: 16px;
+    color: #eaeaea;
+    max-width: 250px;
+}
+
+.footer-list {
+    list-style: none;
+    font-size: 16px;
+}
+
+.footer-list li {
+    margin-bottom: 10px;
+}
+
+.footer-list a {
+    color: #eaeaea;
+    transition: color 0.3s ease;
+}
+
+.footer-list a:hover {
+    color: #e94560;
+}
+
+.accent {
+    color: #e94560;
+}
+
+/* Нижняя часть подвала */
+.footer-bottom {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #0f3460;
+    font-size: 14px;
+    color: #eaeaea;
+}
+
+/* --- АДАПТИВНОСТЬ (для мобильных) --- */
+@media (max-width: 768px) {
+    .header-inner {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .search-box {
+        width: 100%;
+    }
+    
+    .nav-list {
+        gap: 15px;
+        font-size: 14px;
+    }
+
+    .footer-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-desc {
+        margin: 0 auto;
+    }
+}
+/* --- СТИЛИ ДЛЯ ПАНЕЛИ ФИЛЬТРОВ --- */
+.filter-panel {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap; /* Чтобы кнопки переносились на новую строку на телефонах */
+}
+
+.filter-btn {
+    background-color: #16213e; /* В тон карточкам */
+    color: #eaeaea;
+    border: 1px solid #0f3460; /* В тон меню */
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Эффект при наведении на кнопку */
+.filter-btn:hover {
+    border-color: #e94560;
+    color: #e94560;
+    background-color: #0f3460;
+}
+
+/* Активная кнопка (когда фильтр выбран) */
+.filter-btn.active {
+    background-color: #e94560; /* Твой акцентный красно-розовый */
+    color: #ffffff;
+    border-color: #e94560;
+    box-shadow: 0 4px 10px rgba(233, 69, 96, 0.3); /* Легкое свечение */
+}
+
+/* Плавное исчезновение карточек при фильтрации */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
+}
+
+/* Класс, который скрывает карточку */
+.card.hide {
+    display: none;
+}
+/* --- СТИЛИ ДЛЯ СТРАНИЦЫ ВХОДА --- */
+.auth-container {
+    max-width: 400px;
+    margin: 40px auto;
+    background-color: #16213e; /* Цвет карточек */
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 14px;
+    color: #aaa;
+}
+
+.form-control {
+    background-color: #0f3460; /* Цвет меню */
+    border: 1px solid #0f3460;
+    color: #eaeaea;
+    padding: 12px 15px;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-control:focus {
+    border-color: #e94560; /* Акцентный цвет при клике */
+}
+
+.btn-submit {
+    background-color: #e94560;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+.btn-submit:hover {
+    background-color: #c93b52; /* Чуть темнее при наведении */
+}
+
+.auth-link-text {
+    text-align: center;
+    font-size: 14px;
+    color: #aaa;
+    margin-top: 10px;
+}
+
+.auth-link-text a {
+    color: #e94560;
+    text-decoration: none;
+}
+
+.auth-link-text a:hover {
+    text-decoration: underline;
+}
+/* --- СТИЛИ ДЛЯ МОДАЛЬНОГО ОКНА --- */
+.modal {
+    display: none; /* Вот эта строчка прячет окно, пока мы на него не кликнем */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(26, 26, 46, 0.9); /* Твой фон с прозрачностью */
+    backdrop-filter: blur(5px); /* Размытие фона */
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background-color: #16213e;
+    border-radius: 10px;
+    padding: 20px;
+    width: 90%;
+    max-width: 800px;
+    position: relative;
+    box-shadow: 0 0 30px rgba(233, 69, 96, 0.4);
+    border: 1px solid #0f3460;
+    animation: fadeIn 0.3s ease;
+}
+
+/* Крестик для закрытия */
+.close-modal {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    color: #eaeaea;
+    font-size: 35px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.close-modal:hover {
+    color: #e94560;
+}
+
+/* Расположение картинки и текста */
+.modal-body {
+    display: flex;
+    gap: 20px;
+}
+
+.modal-img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #0f3460;
+}
+
+.modal-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.modal-name {
+    color: #e94560;
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.modal-game {
+    color: #aaa;
+    font-size: 16px;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.modal-desc {
+    color: #eaeaea;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Адаптив для телефонов */
+@media (max-width: 768px) {
+    .modal-body {
+        flex-direction: column;
+        text-align: center;
+    }
+    .modal-img {
+        width: 200px;
+        height: 200px;
+        margin: 0 auto;
+    }
+}
+
+/* Плавное появление */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+/* --- СТИЛИ ДЛЯ СТРАНИЦЫ "О ПРОЕКТЕ" --- */
+.about-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-block {
+    background-color: #16213e;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 4px solid #e94560; /* Красивая акцентная полоска слева */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.about-block h3 {
+    color: #e94560;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.about-block p {
+    color: #eaeaea;
+    font-size: 16px;
+    line-height: 1.7;
+}
+/* --- СТИЛИ ДЛЯ СТРАНИЦЫ "ВСЕЛЕННЫЕ" --- */
+.universe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.universe-card {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    display: block;
+    height: 250px;
+    text-decoration: none;
+    border: 1px solid #0f3460;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.universe-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(233, 69, 96, 0.4);
+}
+
+.universe-img-wrap {
+    width: 100%;
+    height: 100%;
+}
+
+.universe-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.universe-card:hover .universe-img {
+    transform: scale(1.1); /* Легкий зум при наведении */
+}
+
+.universe-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: linear-gradient(to top, rgba(22, 33, 62, 0.95), transparent); /* Градиент снизу */
+}
+
+.universe-info h3 {
+    color: #e94560;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.universe-info p {
+    color: #aaa;
+    font-size: 14px;
+}
+/* --- СТИЛИ ДЛЯ СТРАНИЦЫ КАТАЛОГ --- */
+.catalog-banner {
+    background: linear-gradient(135deg, #0f3460, #16213e);
+    border: 1px solid #e94560;
+    border-radius: 10px;
+    padding: 40px 30px;
+    text-align: center;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.catalog-banner h1 {
+    color: #e94560;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.catalog-banner p {
+    color: #eaeaea;
+    font-size: 16px;
+}
+/* --- УЛУЧШЕННАЯ АДАПТИВНОСТЬ ДЛЯ ТЕЛЕФОНОВ --- */
+@media (max-width: 768px) {
+    /* Сетка карточек на телефоне (по 2 в ряд, если влезают, иначе по 1) */
+    .character-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); 
+        gap: 15px;
+    }
+    
+    /* Модальное окно (чтобы не было огромным) */
+    .modal-content {
+        width: 95%;
+        padding: 15px;
+    }
+    .modal-img {
+        width: 100%;
+        height: 250px; /* Ограничиваем высоту картинки на телефоне */
+    }
+    .modal-name {
+        font-size: 22px;
+    }
+    .modal-game {
+        font-size: 14px;
+    }
+    .modal-desc {
+        font-size: 14px;
+    }
+
+    /* Вселенные (по одной в ряд) */
+    .universe-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Баннер каталога */
+    .catalog-banner h1 {
+        font-size: 24px;
+    }
+}
