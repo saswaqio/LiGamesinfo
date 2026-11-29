@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 — LiGames.info</title>
+    <link rel="stylesheet" href="../web/css/site.css">
+    <style>
+        .error-page {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .error-code {
+            font-size: clamp(90px, 25vw, 180px);
+            line-height: 1;
+            color: #e94560;
+            text-shadow: 0 0 20px rgba(233, 69, 96, 0.6);
+        }
+
+        .error-text {
+            font-size: 20px;
+            margin: 20px 0 30px;
+        }
+        .pixel-cat {
+            position: fixed;
+            left: 0;
+            top: 0;
+            width: 80px;
+            height: 55px;
+            pointer-events: none;
+            z-index: 10;
+            image-rendering: pixelated;
+        }
+    </style>
+</head>
+<body>
+    <main class="error-page">
+        <h1 class="error-code">404</h1>
+        <p class="error-text">Разрабу было в лом это оформлять, извините</p>
+        <a href="../index.html" class="btn-login">На главную</a>
+    </main>
+    <canvas class="pixel-cat" id="pixelCat" width="16" height="11" aria-hidden="true"></canvas>
+
+    <script>
+        const cat = document.getElementById('pixelCat');
+        const ctx = cat.getContext('2d');
+
+        // o - шерсть, k - глаз, p - нос, точка - пусто (котик смотрит вправо)
+        const body = [
+            '..........o...o.',
+            '.o........oo.oo.',
+            'o.........ooooo.',
+            'o.........okoko.',
+            '.o........oopoo.',
+            '..oooooooooooo..',
+            '...ooooooooooo..',
+            '...oooooooooo...',
+            '...oooooooooo...'
+        ];
+        // два кадра лапок
+        const legs = [
+            ['..oo.oo..oo.oo..', '..o...o..o...o..'],
+            ['...oo.....oo....', '...oo.....oo....']
+        ];
+        const palette = { o: '#f4a259', k: '#1a1a2e', p: '#e94560' };
+
+        function draw(frame) {
+            ctx.clearRect(0, 0, cat.width, cat.height);
+            body.concat(legs[frame]).forEach((row, y) => {
+                [...row].forEach((pixel, x) => {
+                    if (palette[pixel]) {
+                        ctx.fillStyle = palette[pixel];
+                        ctx.fillRect(x, y, 1, 1);
+                    }
+                });
+            });
+        }
+
+        const maxX = () => Math.max(0, window.innerWidth - cat.offsetWidth);
+        const maxY = () => Math.max(0, window.innerHeight - cat.offsetHeight);
+
+        let x = Math.random() * maxX();
+        let y = Math.random() * maxY();
+        let targetX, targetY, speed;
+        let direction = 1;
+        let lastTime = 0;
+
+        function newTarget() {
+            targetX = Math.random() * maxX();
+            targetY = Math.random() * maxY();
+            speed = 120 + Math.random() * 180; // пикселей в секунду
+        }
+
+        function run(time) {
+            const delta = Math.min((time - lastTime) / 1000, 0.05);
+            lastTime = time;
+
+            const dx = targetX - x;
+            const dy = targetY - y;
+            const distance = Math.hypot(dx, dy);
+            const step = speed * delta;
+
+            if (distance <= step) {
+                x = targetX;
+                y = targetY;
+                newTarget();
+            } else {
+                x += dx / distance * step;
+                y += dy / distance * step;
+                direction = dx < 0 ? -1 : 1;
+            }
+
+            // если окно уменьшили, котик не убегает за край
+            x = Math.min(x, maxX());
+            y = Math.min(y, maxY());
+
+            cat.style.transform = `translate(${x}px, ${y}px) scaleX(${direction})`;
+            draw(Math.floor(time / 120) % 2);
+            requestAnimationFrame(run);
+        }
+
+        newTarget();
+        requestAnimationFrame(run);
+    </script>
+</body>
+</html>
