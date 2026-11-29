@@ -5,6 +5,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Каталог персонажей — LiGames.info</title>
     <link rel="stylesheet" href="../web/css/site.css">
+    <style>
+        /* Мечи по углам баннера */
+        .catalog-banner {
+            position: relative;
+        }
+        .catalog-banner .corner-swords {
+            position: absolute;
+            font-size: 40px;
+            line-height: 1;
+            transform: none;
+            opacity: 0.4;
+            pointer-events: none;
+            transition: opacity 0.3s ease, filter 0.3s ease;
+        }
+        .catalog-banner .top-left     { top: 15px;    left: 15px; }
+        .catalog-banner .top-right    { top: 15px;    right: 15px; }
+        .catalog-banner .bottom-left  { bottom: 15px; left: 15px; }
+        .catalog-banner .bottom-right { bottom: 15px; right: 15px; }
+        .catalog-banner:hover .corner-swords {
+            opacity: 1;
+            filter: drop-shadow(0 0 6px #e94560) drop-shadow(0 0 14px #e94560);
+        }
+    </style>
 </head>
 <body>
 
