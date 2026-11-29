@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация — LiGames.info</title>
+    <link rel="stylesheet" href="../web/css/site.css">
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="../index.html" class="logo-link">
+                <img src="../logo.png" alt="LiGames.info" class="logo-img">
+            </a>
+            <div class="search-box">
+                <input type="text" placeholder="Поиск персонажа..." class="search-input">
+                <button class="search-btn">Найти</button>
+            </div>
+            <a href="login.html" class="btn-login">Войти</a>
+        </div>
+    </header>
+
+    <!-- МЕНЮ -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="../index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="universes.html">Вселенные</a></li>
+                <li><a href="about.html">О проекте</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ (ФОРМА ВХОДА) -->
+    <main class="container main-content">
+        <div class="auth-container">
+            <h2 class="page-title" style="text-align: center;">Регистрация</h2>
+            
+                        <form class="auth-form" id="registerForm">
+                <div class="form-group">
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" class="form-control" placeholder="Введите ваше имя" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" class="form-control" placeholder="Введите ваш email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" class="form-control" placeholder="Придумайте пароль" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password-confirm">Повторите пароль</label>
+                    <input type="password" id="password-confirm" class="form-control" placeholder="Повторите пароль" required>
+                </div>
+
+                <button type="submit" class="btn-submit">Зарегистрироваться</button>
+                
+                <p class="auth-link-text">
+                    Уже есть аккаунт? <a href="login.html">Войти</a>
+                </p>
+            </form>
+        </div>
+    </main>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <h4 class="footer-logo">LiGames.info</h4>
+                <p class="footer-desc">Портфолио игровых персонажей. Исследуй героев из твоих любимых игр.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <ul class="footer-list">
+                    <li><span class="accent">Email:</span> Bershadsk.nd@yandex.ru</li>
+                    <li><span class="accent">Телефон:</span> +7 990 058 2276</li>
+                    <li><span class="accent">Телеграм:</span> @saswqio</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Правовая информация</h4>
+                <ul class="footer-list">
+                    <li><a href="../docs/privacy.pdf">Политика конфиденциальности</a></li>
+                    <li><a href="../views/offer.html">Публичная оферта</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 LiGames.info. Все права защищены.</p>
+        </div>
+    </footer>
+        <script>
+        document.getElementById('registerForm').addEventListener('submit', function(event) {
+            event.preventDefault(); 
+
+            // Получаем значения паролей
+            const pass1 = document.getElementById('password').value;
+            const pass2 = document.getElementById('password-confirm').value;
+
+            // Проверяем, совпадают ли они
+            if (pass1 !== pass2) {
+                alert('Ошибка: Пароли не совпадают!');
+                return; // Останавливаем дальнейшее выполнение
+            }
+
+            // Если всё хорошо
+            alert('Регистрация прошла успешно! Теперь вы можете войти.');
+            window.location.href = 'login.html'; // Перекидываем на страницу входа
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог персонажей — LiGames.info</title>
+    <link rel="stylesheet" href="../web/css/site.css">
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="../index.html" class="logo-link">
+                <img src="../logo.png" alt="LiGames.info" class="logo-img">
+            </a>
+            <div class="search-box">
+                <!-- Теперь при нажатии на кнопку Найти мы переходим в каталог -->
+                <input type="text" placeholder="Поиск персонажа..." class="search-input">
+                <button class="search-btn" onclick="window.location.href='catalog.html'">Найти</button>
+            </div>
+            <a href="login.html" class="btn-login">Войти</a>
+        </div>
+    </header>
+
+    <!-- МЕНЮ -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="../index.html">Главная</a></li>
+                <li><a href="catalog.html" class="active">Каталог</a></li>
+                <li><a href="universes.html">Вселенные</a></li>
+                <li><a href="about.html">О проекте</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ -->
+    <main class="container main-content">
+                <!-- Баннер каталога -->
+        <div class="catalog-banner">
+            <!-- Перекрещенные мечи в углах -->
+            <div class="corner-swords top-left">⚔️</div>
+            <div class="corner-swords top-right">⚔️</div>
+            <div class="corner-swords bottom-left">⚔️</div>
+            <div class="corner-swords bottom-right">⚔️</div>
+
+            <h1>Полный каталог героев</h1>
+            <!-- Текст, который будет меняться -->
+            <p id="banner-advice" class="banner-advice">Исследуй легендарных персонажей, их истории и способности в одном месте.</p>
+        </div>
+        
+
+        <!-- Сетка карточек (копируем сюда все 6 карточек с главной) -->
+        <div class="character-grid">
+            <!-- Карточка 1 (Геральт) -->
+            <div class="card" data-category="rpg" data-desc="Ведьмак школы Волка. Опытный охотник на чудовищ, обладающий сверхчеловеческими рефлексами и магическими знаками.">
+                <div class="card-img-wrap">
+                    <img src="../geralt.jpg" alt="Геральт" class="card-img">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-name">Геральт из Ривии</h3>
+                    <p class="card-game">Ведьмак 3: Дикая Охота</p>
+                </div>
+            </div>
+
+            <!-- Карточка 2 (2B) -->
+            <div class="card" data-category="action" data-desc="Боевой андроид из отряда Йорха. Обладает смертоносными навыками ближнего боя и может взламывать врагов. Внешне холодна и сдержана, но внутри нее скрывается глубокая история.">
+                <div class="card-img-wrap">
+                    <img src="../2b.jpg" alt="2B" class="card-img">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-name">2B</h3>
+                    <p class="card-game">NieR: Automata</p>
+                </div>
+            </div>
+
+            <!-- Карточка 3 (Кратос) -->
+            <div class="card" data-category="action" data-desc="Спартанский воин, ставший богом войны, а затем отцом. Обладает невероятной физической силой. В скандинавских землях он пытается воспитать сына Атрея и скрыть от него свое темное прошлое.">
+                <div class="card-img-wrap">
+                    <img src="../kratos.jpg" alt="Кратос" class="card-img">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-name">Кратос</h3>
+                    <p class="card-game">God of War</p>
+                </div>
+            </div>
+
+            <!-- Карточка 4 (Элли) -->
+            <div class="card" data-category="horror" data-desc="Девушка, родившаяся в мире после апокалипсиса. Укус зомби не заразил её, что делает её ключом к спасению человечества. Смелая и жестокая в выживании, но сохранившая человечность.">
+                <div class="card-img-wrap">
+                    <img src="../ellie.jpg" alt="Элли" class="card-img">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-name">Элли</h3>
+                    <p class="card-game">The Last of Us</p>
+                </div>
+            </div>
+
+            <!-- Карточка 5 (Мастер Чиф) -->
+            <div class="card" data-category="action" data-desc="Суперсолдат СПАРТАНЕЦ-II по прозвищу Джон-117. Мастер Чиф — легендарный защитник человечества, сражающийся с инопланетными силами Ковенанта и Потопом.">
+                <div class="card-img-wrap">
+                    <img src="../master-chief.png" alt="Мастер Чиф" class="card-img">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-name">Мастер Чиф</h3>
+                    <p class="card-game">Halo</p>
+                </div>
+            </div>
+
+            <!-- Карточка 6 (Лара) -->
+            <div class="card" data-category="action" data-desc="Знаменитая британская расхитительница гробниц и археолог. Ловкая, умная и невероятно выносливая. Исследует древние руины по всему миру в поисках артефактов и приключений.">
+                <div class="card-img-wrap">
+                    <img src="../lara.png" alt="Лара Крофт" class="card-img">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-name">Лара Крофт</h3>
+                    <p class="card-game">Tomb Raider</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ПОДВАЛ (стандартный) -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <h4 class="footer-logo">LiGames.info</h4>
+                <p class="footer-desc">Портфолио игровых персонажей. Исследуй героев из твоих любимых игр.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <ul class="footer-list">
+                    <li><span class="accent">Email:</span> Bershadsk.nd@yandex.ru</li>
+                    <li><span class="accent">Телефон:</span> +7 990 058 2276</li>
+                    <li><span class="accent">Телеграм:</span> @saswqio</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Правовая информация</h4>
+                <ul class="footer-list">
+                    <li><a href="../views/privacy.html">Политика конфиденциальности</a></li>
+                   <li><a href="../views/offer.html">Публичная оферта</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 LiGames.info. Все права защищены.</p>
+        </div>
+    <!-- МОДАЛЬНОЕ ОКНО -->
+    <div id="characterModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <img id="modalImg" src="" alt="Персонаж" class="modal-img">
+                <div class="modal-info">
+                    <h2 id="modalName" class="modal-name"></h2>
+                    <p id="modalGame" class="modal-game"></p>
+                    <p id="modalDesc" class="modal-desc"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- СКРИПТ ДЛЯ ОКНА -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const modal = document.getElementById('characterModal');
+            const modalImg = document.getElementById('modalImg');
+            const modalName = document.getElementById('modalName');
+            const modalGame = document.getElementById('modalGame');
+            const modalDesc = document.getElementById('modalDesc');
+            const closeBtn = document.querySelector('.close-modal');
+            const allCards = document.querySelectorAll('.card');
+
+            allCards.forEach(card => {
+                card.addEventListener('click', () => {
+                    const imgSrc = card.querySelector('.card-img').src;
+                    const name = card.querySelector('.card-name').innerText;
+                    const game = card.querySelector('.card-game').innerText;
+                    
+                    // Берем описание из атрибута data-desc (мы добавим его ниже)
+                    const desc = card.getAttribute('data-desc') || 'Описание пока отсутствует.';
+
+                    modalImg.src = imgSrc;
+                    modalName.innerText = name;
+                    modalGame.innerText = game;
+                    modalDesc.innerText = desc;
+
+                    modal.style.display = 'flex';
+                });
+            });
+
+            closeBtn.addEventListener('click', () => {
+                modal.style.display = 'none';
+            });
+
+            window.addEventListener('click', (event) => {
+                if (event.target === modal) {
+                    modal.style.display = 'none';
+                }
+            });
+        });
+    </script>
+    </footer>
+    <!-- ЖИВОЙ ПОИСК ДЛЯ КАТАЛОГА -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const searchInput = document.querySelector('.search-input');
+            const cards = document.querySelectorAll('.card');
+
+            searchInput.addEventListener('input', () => {
+                const searchText = searchInput.value.toLowerCase().trim();
+                
+                cards.forEach(card => {
+                    const cardText = card.textContent.toLowerCase();
+                    if (cardText.includes(searchText)) {
+                        card.style.display = 'block'; // Показываем
+                    } else {
+                        card.style.display = 'none'; // Скрываем
+                    }
+                });
+            });
+        });
+    </script>
+    <!-- ГЕНЕРАТОР СОВЕТОВ ДЛЯ БАННЕРА -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const adviceElement = document.getElementById('banner-advice');
+            
+            // Если элемента нет на странице, ничего не делаем
+            if (!adviceElement) return;
+
+            // Твой огромный список советов
+            const advices = [
+                "Исследуй легендарных персонажей, их истории и способности в одном месте.",
+                "Осторожно: Геральт может украсть твое сердце! 🐺",
+                "Здесь обитают легенды... и один кухонный нож. 🔪",
+                "Выбери своего героя, пока Кратос не разозлился! 🔥",
+                "2B рекомендует не забывать сохраняться. 💾",
+                "Элли говорит, что здесь безопаснее, чем в Сиэтле. 🍄",
+                "Мастер Чиф одобряет этот каталог. 🪖",
+                "Лара Крофт уже нашла здесь древний артефакт. 🏺",
+                "Судьба выбирает героев. А ты выбрал своего? ⚔️",
+                "Не забудь покормить своего ездового кота перед походом. 🐈",
+                "Осторожно! В этом каталоге водятся драконы. 🐉",
+                "Геральт советует: «Ведьмаку заплатите чеканной монетой». 💰",
+                "Кратос: «Boy! Прочитай описание персонажа». 👦",
+          
+                "2B: «Мы пойдем туда, куда ведет нас судьба». 🌸",
+                "Здесь собраны лучшие из лучших. И даже Геральт. 😎",
+                "Наклоняй карточки — они смотрят на тебя в ответ! 👀",
+                
+                "Твой меч уже наготове, путник? 🗡️",
+                "Внимание: Геральт не любит порталы. Не упоминай их при нем. 🌪️",
+                "Совет от Элли: «Всегда проверяй, нет ли в комнате зараженных». 🦠",
+                "Мастер Чиф: «Нам нужен более крупный каталог». 🚀",
+                "Лара Крофт: «Главное — не наступи на змею в траве». 🐍",
+                "Главный секрет: чтобы стать легендой, не нужно быть героем.",
+                "Каждый герой когда-то был просто NPC. Играй свою роль! 🎭",
+                "Если ты видишь этот текст, значит, ты зашел в Каталог. Поздравляем! 🎉",
+                "Тут так темно... Не забудь включить фонарик (или просто наведи мышку). 🔦",
+                "Не переживай, здесь нет квестов с лягушками. Мы проверяли. 🐸",
+                "Совет: Попробуй ввести «Геральт» в поиск. Работает! 🔍"
+            ];
+
+            let currentIndex = 0;
+
+            // Функция смены текста
+            function changeAdvice() {
+                adviceElement.style.opacity = 0;
+
+                setTimeout(() => {
+                    let randomIndex;
+                    do {
+                        randomIndex = Math.floor(Math.random() * advices.length);
+                    } while (randomIndex === currentIndex && advices.length > 1);
+                    
+                    currentIndex = randomIndex;
+                    adviceElement.innerText = advices[currentIndex];
+                    adviceElement.style.opacity = 1;
+                }, 500); 
+            }
+
+            // Меняем текст каждые 5 секунд
+            setInterval(changeAdvice, 5000);
+        });
+    </script>
+</body>
+</html>

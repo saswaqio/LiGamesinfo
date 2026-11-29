@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LiGames.info — Каталог игровых персонажей</title>
+    <link rel="stylesheet" href="web/css/site.css">
+    
+       </head>
+<body>
+  <!-- КОНТЕЙНЕР ДЛЯ ПИКСЕЛЬНОГО ДОЖДЯ -->
+    <div class="pixel-rain-container" id="rainContainer"></div>
+    <!-- ШАПКА -->
+    <header class="header">
+        <div class="container header-inner">
+            <!-- Логотип-щит -->
+            <a href="index.html" class="logo-link">
+                <img src="logo.png" alt="LiGames.info" class="logo-img">
+            </a>
+            
+                     <!-- Поиск -->
+            <div class="search-box">
+                <input type="text" placeholder="Поиск персонажа..." class="search-input" id="searchInput">
+                <button class="search-btn" id="searchBtn">Найти</button>
+            </div>
+
+            <!-- Кнопка Войти -->
+            <a href="views/login.html" class="btn-login">Войти</a>
+        </div>
+    </header>
+
+    <!-- МЕНЮ НАВИГАЦИИ -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="index.html" class="active">Главная</a></li>
+                <li><a href="views/catalog.html">Каталог</a></li>
+                <li><a href="views/universes.html">Вселенные</a></li>
+                <li><a href="views/about.html">О проекте</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ОСНОВНОЕ СОДЕРЖИМОЕ -->
+    <main class="container main-content">
+        <h2 class="page-title">Каталог персонажей</h2>
+        <!-- Панель фильтров -->
+        <div class="filter-panel">
+            <button class="filter-btn active" data-filter="all">Все</button>
+            <button class="filter-btn" data-filter="rpg">RPG</button>
+            <button class="filter-btn" data-filter="action">Экшен</button>
+            <button class="filter-btn" data-filter="horror">Хоррор</button>
+        </div>
+
+        <div class="character-grid">
+                               <!-- Карточка 1 -->
+            <div class="card" data-category="rpg" data-name="Геральт из Ривии" data-game="Ведьмак 3: Дикая Охота" data-desc="Ведьмак школы Волка. Опытный охотник на чудовищ, обладающий сверхчеловеческими рефлексами и магическими знаками. Его главная цель — защитить Цири и найти свое место в мире.">
+                <div class="card-img-wrap">
+                    <img src="geralt.jpg" alt="Геральт из Ривии" class="card-img">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-name">Геральт из Ривии</h3>
+                    <p class="card-game">Ведьмак 3: Дикая Охота</p>
+                </div>
+            </div>
+            <!-- Карточка 2 -->
+                        <div class="card" data-category="action" data-name="2B" data-game="NieR: Automata" data-desc="Боевой андроид из отряда Йорха. Обладает смертоносными навыками ближнего боя и может взламывать врагов. Внешне холодна и сдержана, но внутри нее скрывается глубокая история.">
+                <div class="card-img-wrap">
+                    <img src="2b.jpg" alt="2B" class="card-img">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-name">2B</h3>
+                    <p class="card-game">NieR: Automata</p>
+                </div>
+            </div>
+
+            <!-- Карточка 3 -->
+            <div class="card" data-category="action" data-name="Кратос" data-game="God of War" data-desc="Спартанский воин, ставший богом войны, а затем отцом. Обладает невероятной физической силой. В скандинавских землях он пытается воспитать сына Атрея и скрыть от него свое темное прошлое.">
+                <div class="card-img-wrap">
+                    <img src="kratos.jpg" alt="Кратос" class="card-img">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-name">Кратос</h3>
+                    <p class="card-game">God of War</p>
+                </div>
+            </div>
+            
+            <!-- Карточка 4 -->
+                        <div class="card" data-category="horror" data-name="Элли" data-game="The Last of Us" data-desc="Девушка, родившаяся в мире после апокалипсиса. Укус зомби не заразил её, что делает её ключом к спасению человечества. Смелая и жестокая в выживании, но сохранившая человечность.">
+                <div class="card-img-wrap">
+                    <img src="ellie.jpg" alt="Элли" class="card-img">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-name">Элли</h3>
+                    <p class="card-game">The Last of Us</p>
+                </div>
+            </div>
+
+            <!-- Карточка 5 -->
+                       <div class="card" data-category="action" data-name="Мастер Чиф" data-game="Halo" data-desc="Суперсолдат СПАРТАНЕЦ-II по прозвищу Джон-117. Мастер Чиф — легендарный защитник человечества, сражающийся с инопланетными силами Ковенанта и Потопом.">
+     <div class="card-img-wrap">
+                    <img src="master-chief.png" alt="Мастер Чиф" class="card-img">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-name">Мастер Чиф</h3>
+                    <p class="card-game">Halo</p>
+                </div>
+            </div>
+
+            <!-- Карточка 6 -->
+                        <div class="card" data-category="action" data-name="Лара Крофт" data-game="Tomb Raider" data-desc="Знаменитая британская расхитительница гробниц и археолог. Ловкая, умная и невероятно выносливая. Исследует древние руины по всему миру в поисках артефактов и приключений.">
+                <div class="card-img-wrap">
+                    <img src="lara.png" alt="Лара Крофт" class="card-img">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-name">Лара Крофт</h3>
+                    <p class="card-game">Tomb Raider</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- МОДАЛЬНОЕ ОКНО ПЕРСОНАЖА -->
+    <div id="characterModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <img id="modalImg" src="" alt="Персонаж" class="modal-img">
+                <div class="modal-info">
+                    <h2 id="modalName" class="modal-name"></h2>
+                    <p id="modalGame" class="modal-game"></p>
+                    <p id="modalDesc" class="modal-desc"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <!-- Левая часть -->
+            <div class="footer-col">
+                <h4 class="footer-logo">LiGames.info</h4>
+                <p class="footer-desc">Портфолио игровых персонажей. Исследуй героев из твоих любимых игр.</p>
+            </div>
+            
+            <!-- Центр -->
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <ul class="footer-list">
+                    <li><span class="accent">Email:</span> Bershadsk.nd@yandex.ru</li>
+                    <li><span class="accent">Телефон:</span> +79900582276 </li>
+                    <li><span class="accent">Телеграм:</span> @saswqio</li>
+                </ul>
+            </div>
+
+            <!-- Правая часть -->
+            <div class="footer-col">
+                <h4>Правовая информация</h4>
+                <ul class="footer-list">
+                    <li><a href="views/privacy.html">Политика конфиденциальности</a></li>
+                   <li><a href="views/offer.html">Публичная оферта</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 LiGames.info. Все права защищены.</p>
+        </div>
+    </footer>
+    <script>
+document.addEventListener('DOMContentLoaded', () => {
+    // 1. ФИЛЬТРЫ
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.card');
+
+    filterButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            filterButtons.forEach(btn => btn.classList.remove('active'));
+            button.classList.add('active');
+            const filterValue = button.getAttribute('data-filter');
+
+            cards.forEach(card => {
+                const category = card.getAttribute('data-category');
+                if (filterValue === 'all' || filterValue === category) {
+                    card.classList.remove('hide');
+                } else {
+                    card.classList.add('hide');
+                }
+            });
+        });
+    });
+
+    // 2. МОДАЛЬНОЕ ОКНО
+    const modal = document.getElementById('characterModal');
+    const closeBtn = document.querySelector('.close-modal');
+
+    cards.forEach(card => {
+        card.addEventListener('click', () => {
+            const imgSrc = card.querySelector('.card-img').src;
+            const name = card.querySelector('.card-name').innerText;
+            const game = card.querySelector('.card-game').innerText;
+            const desc = card.getAttribute('data-desc') || 'Нет описания';
+
+            document.getElementById('modalImg').src = imgSrc;
+            document.getElementById('modalName').innerText = name;
+            document.getElementById('modalGame').innerText = game;
+            document.getElementById('modalDesc').innerText = desc;
+
+            modal.style.display = 'flex';
+        });
+    });
+
+    if(closeBtn) {
+        closeBtn.addEventListener('click', () => modal.style.display = 'none');
+    }
+    window.addEventListener('click', (e) => {
+        if (e.target === modal) modal.style.display = 'none';
+    });
+
+    // 3. 3D НАКЛОН
+    cards.forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+            const rect = card.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            const centerX = rect.width / 2;
+            const centerY = rect.height / 2;
+            const rotateX = ((y - centerY) / centerY) * -15;
+            const rotateY = ((x - centerX) / centerX) * 15;
+            card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.05)`;
+        });
+        card.addEventListener('mouseleave', () => {
+            card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) scale(1)';
+            card.style.transition = 'transform 0.5s ease';
+        });
+        card.addEventListener('mouseenter', () => card.style.transition = 'none');
+    });
+
+    // 4. ПИКСЕЛЬНЫЙ ДОЖДЬ
+    const rain = document.getElementById('rainContainer');
+    const colors = ['', 'blue', 'white'];
+
+    for (let i = 0; i < 50; i++) {
+        const drop = document.createElement('div');
+        drop.classList.add('pixel-drop');
+
+        const color = colors[Math.floor(Math.random() * colors.length)];
+        if (color) drop.classList.add(color);
+
+        const size = 3 + Math.random() * 5;
+        drop.style.width = size + 'px';
+        drop.style.height = size + 'px';
+        drop.style.left = Math.random() * 100 + '%';
+        drop.style.animationDuration = 4 + Math.random() * 6 + 's';
+        drop.style.animationDelay = Math.random() * 8 + 's';
+
+        rain.appendChild(drop);
+    }
+
+    // 5. СВЕЧЕНИЕ И ИСКРЫ ЗА КЛИНКОМ
+    let lastSpark = 0;
+
+    document.addEventListener('mousemove', (e) => {
+        const now = Date.now();
+        if (now - lastSpark < 30) return; // чтобы искр не было слишком много
+        lastSpark = now;
+
+        const spark = document.createElement('div');
+        spark.className = 'cursor-spark';
+        // кончик меча находится правее и выше точки клика
+        spark.style.left = e.clientX + 27 + 'px';
+        spark.style.top = e.clientY - 30 + 'px';
+        document.body.appendChild(spark);
+
+        const dx = (Math.random() - 0.5) * 20;
+        const dy = Math.random() * 25;
+
+        spark.animate(
+            [
+                { transform: 'translate(0, 0) scale(1)', opacity: 1 },
+                { transform: `translate(${dx}px, ${dy}px) scale(0)`, opacity: 0 }
+            ],
+            { duration: 500, easing: 'ease-out' }
+        ).onfinish = () => spark.remove();
+    });
+});
+</script>
+</body>
+</html>
